@@ -1,0 +1,9 @@
+{
+  "name": "My Hours",
+  "short_name": "My Hours",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#0a66d8",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
